@@ -59,6 +59,5 @@ Password: Admin@123
 - Admin can add users and stores, see dashboard with counts, filter and sort tables
 - Normal users can signup, browse stores, give ratings from 1-5, change password
 - Store owners can see who rated their store and the average rating
-- All forms have validation (name 20-60 chars, password 8-16 with uppercase and special char, etc)
+- All forms have validation (name 20-60 chars, password 8-16 with uppercase and special char, etc.)
 - Tables are sortable by clicking column headers
-# Roxiler_codingChallenge
